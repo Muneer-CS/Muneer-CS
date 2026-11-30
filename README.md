@@ -1,4 +1,4 @@
-# Hi, I'm Muneer
+# Hello There
 
 I'm a 2nd year Computer Science student at **Toronto Metropolitan University**, TMU, interested in cybersecurity, IT systems and data analysis.
 
