@@ -6,9 +6,9 @@ I learn best by building things and working through practical problems. My proje
 
 ### Projects
 
-- **ShapeFinder** — A web application for finding stocks with similar price-chart patterns.
-- **TempShare** — A Rust-based file-sharing application with temporary links, password protection, expiration controls, and resumable downloads.
-- **Discord Backup Bot** — A bot for backing up Discord server structures, including categories, channels, and threads.
+- **ShapeFinder** - A web application for finding stocks with similar price-chart patterns.
+- **TempShare** - A Rust-based file-sharing application with temporary links, password protection, expiration controls, and resumable downloads.
+- **Discord Backup Bot** - A bot for backing up Discord server structures, including categories, channels, and threads.
 
 ### What I'm working toward
 
