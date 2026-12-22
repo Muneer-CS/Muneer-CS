@@ -4,7 +4,7 @@ I'm a 2nd year Computer Science student at **Toronto Metropolitan University**, 
 
 I learn best by building things and working through practical problems. My projects explore secure file sharing, financial data, and automation.
 
-### Projects
+### Some of my Projects:
 
 - **ShapeFinder** - A web application for finding stocks with similar price-chart patterns.
 - **TempShare** - A Rust-based file-sharing application with temporary links, password protection, expiration controls, and resumable downloads.
